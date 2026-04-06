@@ -1,0 +1,48 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Environment ──────────────────────────────────────────
+.env
+.venv/
+env/
+venv/
+
+# ── Large data files ─────────────────────────────────────
+tnau/documents.jsonl
+tnau/cleaned_documents.jsonl
+combined/processed_combined.jsonl
+combined/chunked_combined.jsonl
+output.log
+tnau/images
+*.jsonl
+# ── Vector DB indices ────────────────────────────────────
+chromadb/
+faiss_index/
+
+# ── Model weights & checkpoints ──────────────────────────
+agribot_llama3/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ── HuggingFace cache ────────────────────────────────────
+.cache/
+
+# ── IDE / OS ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/

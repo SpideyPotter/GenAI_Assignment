@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sqlite3 /home/ravindrareddy.kota.23cse/projects/preprocess/chromadb/chroma.sqlite3 \".tables\")",
+      "Bash(du -sh /home/ravindrareddy.kota.23cse/projects/preprocess/*)",
+      "Bash(xargs ls:*)",
+      "Bash(ls /home/ravindrareddy.kota.23cse/projects/preprocess/agribot_llama*)",
+      "Bash(ls -la /home/ravindrareddy.kota.23cse/projects/preprocess/*.py)",
+      "Bash(wc -l /home/ravindrareddy.kota.23cse/projects/preprocess/*.py)",
+      "Bash(python3 -c \"import json; d=json.loads\\(open\\('/home/ravindrareddy.kota.23cse/projects/preprocess/apnikheti/processed_apnikheti.jsonl'\\).readline\\(\\)\\); print\\(json.dumps\\(list\\(d.keys\\(\\)\\), indent=2\\)\\)\")",
+      "Bash(python3:*)",
+      "Bash(conda list:*)",
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Bash(pip show:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(conda install:*)"
+    ]
+  }
+}

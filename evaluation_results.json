@@ -1,0 +1,19 @@
+{
+  "assignment2": {
+    "base_model": {
+      "BLEU-1": 0.1055,
+      "BLEU-4": 0.0267,
+      "ROUGE-1": 0.2054,
+      "ROUGE-2": 0.0665,
+      "ROUGE-L": 0.1439
+    },
+    "finetuned_model": {
+      "BLEU-1": 0.3218,
+      "BLEU-4": 0.1783,
+      "ROUGE-1": 0.4503,
+      "ROUGE-2": 0.2613,
+      "ROUGE-L": 0.3834
+    },
+    "n_examples": 50
+  }
+}
